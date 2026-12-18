@@ -97,7 +97,7 @@ export default function TopBar({
         </button>
 
         <div className="brand-group">
-          <img src="/favicon.svg" alt="" className="brand-logo" />
+          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="brand-logo" />
           <span className="brand-title">{t.appName}</span>
           <span className="brand-badge">PMO</span>
         </div>
